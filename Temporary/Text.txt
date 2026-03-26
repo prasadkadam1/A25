@@ -1,2 +1,4 @@
 A25
 text file
+
+new line
